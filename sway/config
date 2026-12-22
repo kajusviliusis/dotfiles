@@ -142,6 +142,9 @@ exec gammastep
 exec_always mako
 exec_always ~/.config/sway/batteryalert.sh
 
+# Portal
+exec dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway
+
 ### Include system configs ###
 include /etc/sway/config-vars.d/*
 #include /etc/sway/config.d/*
