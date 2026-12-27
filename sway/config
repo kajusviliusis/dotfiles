@@ -45,8 +45,11 @@ bindsym $mod+Shift+e exec swaynag -t warning -m 'Exit Sway?' -B 'Yes, exit sway'
 # Full screen to clipboard
 bindsym Shift+Print exec grim - | wl-copy
 
-# Select area to clipboard
-bindsym Ctrl+Shift+Print exec grim -g "$(slurp)" - | wl-copy
+# Select area and annotate with Swappy
+bindsym Ctrl+Shift+Print exec grim -g "$(slurp)" - | swappy -f -
+
+# Select area directly to clipboard
+bindsym Print exec grim -g "$(slurp)" - | wl-copy
 
 # Move focus
 bindsym $mod+$left focus left
